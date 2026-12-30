@@ -9,9 +9,18 @@
 
 ## Version 2: real reviews under a written policy
 
-Qwen2.5 3B, 7B and 14B judged 30 requests from public reviews of eight studies under a policy written for this benchmark. The best model got the original, a harmless edit and a decisive edit all right for **5 of 30**. A simple phrase search got 15. When a polite request became a forceful one, 7B changed 15 of 30 labels.
+Qwen2.5 3B, 7B and 14B judged 30 requests from public reviews of eight studies under a policy written for this benchmark. The best model got the original, a harmless edit and a decisive edit all right for **5 of 30**. A simple phrase search got 15. When a polite request became a forceful one, 7B changed 15 of 30 answers in the runs that ask for a single label.
 
 Software agents wrote and checked the answers. No human expert has judged them.
+
+| | All three versions right | Right answers | Unnecessary demands | Missed work |
+| --- | ---: | ---: | ---: | ---: |
+| Always "no work" | 0 of 30 | 182 of 292 | 0 of 182 | 88 of 88 |
+| Qwen2.5 3B | 3 of 30 | 166 of 292 | 39 of 182 | 57 of 88 |
+| Qwen2.5 7B | 2 of 30 | 167 of 292 | 44 of 182 | 59 of 88 |
+| Qwen2.5 14B | 5 of 30 | 181 of 292 | 44 of 182 | 44 of 88 |
+
+An unnecessary demand asks for work the policy does not require. Missed work is required work the answer did not ask for. Model rows use the structured form and greedy decoding. Always "no work" is a fixed answer that reads nothing. It gets many answers right because most packets need no work.
 
 [Report](REPORT-v2.md) · [Protocol](PROTOCOL-v2.md) · [Results](results-v2.json) · [Labels](rb2/data/blind_labels.json)
 
