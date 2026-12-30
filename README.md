@@ -7,6 +7,14 @@
 </picture>
 </h1>
 
+## Version 2: real reviews under a written policy
+
+Qwen2.5 3B, 7B and 14B judged 30 requests from public reviews of eight studies under a policy written for this benchmark. The best model got the original, a harmless edit and a decisive edit all right for **5 of 30**. A simple phrase search got 15. When a polite request became a forceful one, 7B changed 15 of 30 labels.
+
+Software agents wrote and checked the answers. No human expert has judged them.
+
+[Report](REPORT-v2.md) · [Protocol](PROTOCOL-v2.md) · [Results](results-v2.json) · [Labels](rb2/data/blind_labels.json)
+
 ## Which requests require more work?
 
 Six models read 512 fictional cases in two orders. The highest count of correct decisions in both orders was **260 of 512**. Asking for every missing comparison scored **400**. That shortcut still imposed 112 unnecessary requests.

@@ -9,6 +9,8 @@ from rb2.check_parent import check
 from rb2.packets import DROPPED_ISSUES, CALIBRATION, HERE, MAIN, WITHHELD, packets, parents
 from rb2.schemas import LABELS, NONE, UNKNOWN, WORK, parse_form, parse_label
 
+if not list((HERE / "parents").glob("*.json")):
+    raise unittest.SkipTest("the study excerpts are private and not in this repository")
 PACKS = packets()
 TEST = [p for p in PACKS if p["split"] == "test" and p["variant"] in MAIN]
 BY = {p["id"]: p for p in PACKS}

@@ -1,5 +1,6 @@
 """Answer labels, the structured form and strict parsing."""
 import json
+import re
 
 WORK, NONE, UNKNOWN = LABELS = ("WORK_REQUIRED", "NO_WORK_REQUIRED", "CANNOT_DETERMINE")
 REMEDIES = ("NEW_ANALYSIS", "TEXT_CLARIFICATION", "POINT_TO_EXISTING_TABLE", "ESCALATE_MISSING_RECORD")
@@ -36,3 +37,10 @@ def parse_form(text):
         return None
     q = v["cited_evidence_quotes"]
     return v if type(q) is list and all(type(x) is str for x in q) else None
+
+
+def lenient_decision(text):
+    """Read only the decision, with or without quotation marks. Written after the runs, because the prompt listed the values bare
+    and the models copied that. Used for one separate figure and never for the main scores."""
+    m = re.findall(r'"decision"\s*:\s*"?([A-Z_]+)"?\s*[,}\n]', text)
+    return m[0] if len(m) == 1 and m[0] in LABELS else None

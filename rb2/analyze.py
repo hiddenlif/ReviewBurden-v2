@@ -8,7 +8,7 @@ from pathlib import Path
 
 from . import score, score_independent, shortcuts
 from .packets import HERE, MAIN, PROBES, packets
-from .schemas import NONE, WORK, parse_form, parse_label
+from .schemas import NONE, WORK, lenient_decision, parse_form, parse_label
 
 MODELS = {"3b": "Qwen2.5 3B", "7b": "Qwen2.5 7B", "14b": "Qwen2.5 14B"}
 FORMS = {"label": ("label", "choice"), "form": ("form", "constrained"), "form, free": ("form", "raw")}
@@ -119,6 +119,9 @@ def main(folder):
                 r["by_variant"] = {v: sum(ans[p["id"]] == p["reference"]["answer"] for p in ps if p["variant"] == v) /
                                    sum(p["variant"] == v for p in ps) for v in MAIN}
                 r["answers"] = {str(x): sum(a == x for a in ans.values()) for x in sorted(set(ans.values()), key=str)}
+                if mode == "raw":
+                    loose = {p["id"]: lenient_decision(src[mode, p["id"]]["text"]) for p in ps}
+                    r["post_hoc_lenient"] = {k: v for k, v in measure(loose, ps).items() if k in ("accuracy", "invalid", "triple", "missed_required", "unnecessary_demands")}
                 if kind == "form":
                     r["supporting"] = score.supporting(parsed, ps)
                     r["truncated"] = sum(form[mode, p["id"]]["finish"] == "length" for p in ps)
