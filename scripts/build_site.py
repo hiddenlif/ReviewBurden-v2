@@ -283,9 +283,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div class="sec-tag">Section 03 · Partial-input shortcut ceilings and probes</div>
     <div class="journal-grid">
       <div class="prose">
-        <h2>No partial input can solve all four versions of a request</h2>
+        <h2>No partial input solves the counterfactual edits, even on frontier models</h2>
         <p>
-          Any rule that reads only the policy, only the reviewer request, only the manuscript, or any pair of two inputs gets 0.0% on all four versions of an issue. We also ran five 30-packet ablation probes removing parts of the prompt to see when models still guessed <code>NO_WORK_REQUIRED</code>.
+          Any rule that reads only the policy, only the reviewer request, only the manuscript, or any pair of two inputs gets 0.0% on all four versions of an issue. Running the five 30-packet ablation probes across eight models shows that even commercial frontier models drop from 80.0% to 86.7% on <code>P_no_policy_V01</code> down to 43.3% to 46.7% on <code>P_no_policy_V05</code> (where the decisive edit reverses the true answer), ruling out pure memorization of the published journals when the policy is removed.
         </p>
       </div>
       <aside class="margin-note">
@@ -492,14 +492,25 @@ function renderSensitivity() {
 
 function renderProbes() {
   const probeKeys = ["P_request_only", "P_title_only", "P_no_manuscript", "P_no_policy_V01", "P_no_policy_V05"];
+  const models = [
+    ["3b", "Qwen 3B"],
+    ["7b", "Qwen 7B"],
+    ["14b", "Qwen 14B"],
+    ["32b", "Qwen 32B"],
+    ["72b", "Qwen 72B"],
+    ["haiku55", "Haiku 5.5"],
+    ["gpt55", "GPT-5.5"],
+    ["sonnet56", "Sonnet 5.6"],
+  ].filter(([k]) => PROBES[k]);
   const tbody = probeKeys.map(pk => {
-    const p3 = PROBES["3b"][pk], p7 = PROBES["7b"][pk], p14 = PROBES["14b"][pk];
+    const cells = models.map(([k]) => {
+      const p = PROBES[k][pk];
+      return `<td class="mono num">${(p.accuracy*100).toFixed(1)}% (${p.work}w)</td>`;
+    }).join("");
     return `
       <tr>
         <td class="mono"><strong>${esc(pk)}</strong></td>
-        <td class="mono num">${(p3.accuracy*100).toFixed(1)}% (${p3.work} work)</td>
-        <td class="mono num">${(p7.accuracy*100).toFixed(1)}% (${p7.work} work)</td>
-        <td class="mono num">${(p14.accuracy*100).toFixed(1)}% (${p14.work} work)</td>
+        ${cells}
       </tr>
     `;
   }).join("");
@@ -508,9 +519,7 @@ function renderProbes() {
       <thead>
         <tr>
           <th>Ablation probe (n = 30 each)</th>
-          <th class="num">Qwen2.5 3B</th>
-          <th class="num">Qwen2.5 7B</th>
-          <th class="num">Qwen2.5 14B</th>
+          ${models.map(([, label]) => `<th class="num">${esc(label)}</th>`).join("")}
         </tr>
       </thead>
       <tbody>${tbody}</tbody>

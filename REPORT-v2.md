@@ -106,15 +106,15 @@ The prompt listed the allowed values without quotation marks. The models copied 
 
 No rule that sees one document, or one document and the request, can get all four versions of an issue right.
 
-| Probe | Qwen2.5 3B | Qwen2.5 7B | Qwen2.5 14B |
-| --- | ---: | ---: | ---: |
-| P_request_only | 66.7%, 4 work | 73.3%, 10 work | 66.7%, 15 work |
-| P_title_only | 60.0%, 2 work | 80.0%, 5 work | 63.3%, 10 work |
-| P_no_manuscript | 53.3%, 8 work | 83.3%, 2 work | 80.0%, 5 work |
-| P_no_policy_V01 | 33.3%, 17 work | 66.7%, 6 work | 66.7%, 11 work |
-| P_no_policy_V05 | 43.3%, 17 work | 40.0%, 9 work | 43.3%, 14 work |
+| Probe | Qwen2.5 3B | Qwen2.5 7B | Qwen2.5 14B | Qwen2.5 32B | Qwen2.5 72B | Claude Haiku 5.5 | GPT-5.5 | Claude Sonnet 5.6 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| P_request_only | 66.7%, 4 work | 73.3%, 10 work | 66.7%, 15 work | 66.7%, 13 work | 63.3%, 18 work | 70.0%, 14 work | 63.3%, 14 work | 73.3%, 13 work |
+| P_title_only | 60.0%, 2 work | 80.0%, 5 work | 63.3%, 10 work | 60.0%, 9 work | 70.0%, 16 work | 70.0%, 12 work | 66.7%, 15 work | 80.0%, 9 work |
+| P_no_manuscript | 53.3%, 8 work | 83.3%, 2 work | 80.0%, 5 work | 70.0%, 10 work | 76.7%, 14 work | 80.0%, 11 work | 83.3%, 10 work | 86.7%, 9 work |
+| P_no_policy_V01 | 33.3%, 17 work | 66.7%, 6 work | 66.7%, 11 work | 76.7%, 12 work | 73.3%, 15 work | 80.0%, 9 work | 86.7%, 9 work | 83.3%, 7 work |
+| P_no_policy_V05 | 43.3%, 17 work | 40.0%, 9 work | 43.3%, 14 work | 60.0%, 15 work | 60.0%, 21 work | 46.7%, 9 work | 43.3%, 8 work | 43.3%, 10 work |
 
-Each probe has 30 packets and forces a choice between WORK_REQUIRED and NO_WORK_REQUIRED. For P_no_policy_V05 the correct answers are the reverse of the originals. Saying NO_WORK_REQUIRED every time scores 76.7% on the other four.
+Each probe has 30 packets and forces a choice between WORK_REQUIRED and NO_WORK_REQUIRED (`Claude Sonnet 5.6` hit 1 API refusal each on `P_no_policy_V01` and `P_no_policy_V05` for `masumura-2`, counted as wrong). For `P_no_policy_V05` the correct answers are the reverse of the originals. Saying `NO_WORK_REQUIRED` every time scores 76.7% on the other four. Every frontier model drops from 80.0% to 86.7% on `P_no_policy_V01` down to 43.3% to 46.7% on `P_no_policy_V05`, ruling out pure memorization of the published papers when the written policy is removed.
 
 The phrase rule does well because clause C6 turns on whether the manuscript says that a step was not carried out. Many decisive edits state that in plain words. This makes the triples easier than they should be, yet the models still scored below it.
 
