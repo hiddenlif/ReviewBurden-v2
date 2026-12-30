@@ -137,3 +137,9 @@
 !/tests/
 /tests/*
 !/tests/test_rb2.py
+
+# Live GitHub Pages report
+!docs/
+!docs/index.html
+!scripts/
+!scripts/build_site.py
