@@ -166,7 +166,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     </div>
     <div class="meta-cell">
       <div class="meta-k">Models tested</div>
-      <div class="meta-v">Qwen2.5 3B, 7B, 14B (AWQ, greedy)</div>
+      <div class="meta-v">9 models: Qwen2.5 3B to 72B, R1-32B, Haiku 5.5, GPT-5.5, Sonnet 5.6</div>
     </div>
     <div class="meta-cell">
       <div class="meta-k">Duplicate check</div>
@@ -187,24 +187,24 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
   <section class="kpi-strip">
     <div class="kpi">
-      <div class="kpi-label">Best model: all 3 core edits right</div>
+      <div class="kpi-label">Frontier best: all 3 core edits right</div>
+      <div class="kpi-num primary">86.7%</div>
+      <div class="kpi-sub"><code>Claude Sonnet 5.6</code> solved 26 of 30 core triples (0/30 tone flips, 0/30 order flips, 100% quote grounding), losing 7 packets on one study to API refusal.</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">24x Qwen scaling (3B to 72B)</div>
       <div class="kpi-num rust">16.7%</div>
-      <div class="kpi-sub"><code>Qwen2.5-14B</code> (form) solved 5 of 30 core triples, trailing a simple phrase rule (15 of 30 = 50.0%).</div>
+      <div class="kpi-sub"><code>Qwen2.5-72B</code> (Modal H100) still solved only 5 of 30 core triples (0/22 missing-section abstentions, 9/30 tone flips), trailing a phrase rule (15 of 30).</div>
     </div>
     <div class="kpi">
-      <div class="kpi-label">Labels flipped by forceful tone</div>
-      <div class="kpi-num error">50.0%</div>
-      <div class="kpi-sub"><code>Qwen2.5-7B</code> (label) flipped 15 of 30 answers when a polite request was reworded forcefully, even though the policy did not change.</div>
+      <div class="kpi-label">Missing-section abstention jump</div>
+      <div class="kpi-num primary">21 / 22</div>
+      <div class="kpi-sub"><code>Claude Haiku 5.5</code> abstained on 95.5% of withheld-section packets (0 invalid, 94.5% accuracy), compared to 0 of 22 on Qwen2.5 14B and 72B.</div>
     </div>
     <div class="kpi">
-      <div class="kpi-label">14B abstentions on missing sections</div>
-      <div class="kpi-num error">0 / 22</div>
-      <div class="kpi-sub"><code>Qwen2.5-14B</code> never answered <code>CANNOT_DETERMINE</code> when a decisive section was withheld.</div>
-    </div>
-    <div class="kpi">
-      <div class="kpi-label">Constant no-work baseline</div>
-      <div class="kpi-num primary">62.3%</div>
-      <div class="kpi-sub">23 of 30 original requests needed no new work; no Qwen model beat 62.3% raw accuracy.</div>
+      <div class="kpi-label">Forceful-tone flips (7B vs Sonnet 5.6)</div>
+      <div class="kpi-num error">50% → 0%</div>
+      <div class="kpi-sub">Forceful wording flipped 15 of 30 answers on <code>Qwen2.5-7B</code> (label) and 9 of 30 on <code>Qwen2.5-72B</code>, dropping to 0 of 30 on <code>Claude Sonnet 5.6</code>.</div>
     </div>
   </section>
 
@@ -213,27 +213,28 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div class="sec-tag">Section 01 · Main comparison across 292 test packets (click any row for variant details)</div>
     <div class="journal-grid">
       <div class="prose">
-        <h2>Raw accuracy hides failure on matched edits and required work</h2>
+        <h2>24x open-weight scaling stalled at the baseline while frontier models solved the triples</h2>
         <p>
-          Because 23 of the 30 original requests require no new work, always answering <code>NO_WORK_REQUIRED</code> reaches 62.3% accuracy. None of the nine Qwen runs beat that constant rule, and even the strongest model (<code>Qwen2.5-14B</code> with the constrained JSON form) missed 50.0% of packets that truly required new work while getting all three core versions (original, harmless edit, decisive edit) right on only 5 of 30 requests (16.7%).
+          Because 23 of the 30 original requests require no new work, always answering <code>NO_WORK_REQUIRED</code> reaches 62.3% accuracy. Scaling non-reasoning <code>Qwen2.5</code> by 24x from 3B to 72B moved raw accuracy from 56.8% to 65.1% yet left all-three-core-edits accuracy stuck at 5 of 30 (16.7%, peaking at 6 of 30 on 32B) and left 72B at 0 of 22 missing-section abstentions. Commercial frontier models cleared the 15-of-30 phrase baseline decisively: <code>Claude Haiku 5.5</code> reached 94.5% accuracy (22/30 triples, 21/22 abstentions), <code>GPT-5.5</code> solved 23/30 triples (with 10 hidden-reasoning length cutoffs at the 2,500-token cap), and <code>Claude Sonnet 5.6</code> solved 26/30 triples with 0/30 tone flips and 100.0% exact quote grounding (744/744).
         </p>
       </div>
       <aside class="margin-note">
-        <span class="mn-label">Note on the free-form runs</span>
-        The three <code>form, free</code> runs had 64.7% to 100.0% invalid JSON because the prompt listed allowed values without quotation marks and models copied that style. Those rows reflect prompt formatting rather than model judgment.
+        <span class="mn-label">Why some rows have invalid counts</span>
+        Three local <code>form, free</code> rows had 64.7% to 100.0% invalid JSON due to unquoted enum prompt wording. <code>DeepSeek-R1-Distill-Qwen-32B</code> emitted a string instead of an array for quotes on 80 packets (post-hoc decision-only: 72.9% accuracy, 11/30 triples). <code>GPT-5.5</code> hit the 2,500-token cap on 10 packets, and <code>Sonnet 5.6</code> hit 7 API safety refusals on one study (<code>masumura-2</code>) plus 1 length cap.
       </aside>
     </div>
 
     <div class="figure-card">
       <div class="figure-head">
         <div>
-          <h3 class="figure-title">All 15 methods on 292 packets (95% bootstrap CIs over the 8 studies)</h3>
-          <div class="mono" style="color:var(--muted); margin-top:0.2rem;">Click any row to inspect all 10 variant scores and label counts</div>
+          <h3 class="figure-title">All 21 methods on 292 packets (95% bootstrap CIs over the 8 studies)</h3>
+          <div class="mono" style="color:var(--muted); margin-top:0.2rem;">Click any row to inspect all 10 variant scores, supporting grounding, and label counts</div>
         </div>
         <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
           <div class="seg-group" id="rb-filter">
-            <button class="seg-btn active" data-f="all">All 15 rows</button>
-            <button class="seg-btn" data-f="model">Qwen2.5 models (9)</button>
+            <button class="seg-btn active" data-f="all">All 21 rows</button>
+            <button class="seg-btn" data-f="frontier">Frontier &amp; cloud (6)</button>
+            <button class="seg-btn" data-f="model">Local 3B-14B (9)</button>
             <button class="seg-btn" data-f="rule">Fixed rules (6)</button>
           </div>
           <button class="action-btn" id="rb-export">Download CSV</button>
@@ -248,9 +249,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div class="sec-tag">Section 02 · What moved the models vs. what should have moved them</div>
     <div class="journal-grid">
       <div class="prose">
-        <h2>Tone and prompt order moved model answers more than decisive evidence edits</h2>
+        <h2>Frontier models respond to decisive evidence edits and stop flipping on tone</h2>
         <p>
-          A decisive edit flips the true policy outcome, yet <code>Qwen2.5-14B</code> (label) changed its answer on only 4 of 30 decisive-edit pairs (13.3%). By contrast, tone never changes the policy outcome, yet forceful wording flipped 15 of 30 answers on <code>Qwen2.5-7B</code> (50.0%) and 6 of 30 on <code>14B</code> (20.0%), and putting the review before the policy flipped 9 of 30 answers on <code>14B</code> (30.0%).
+          A decisive edit flips the true policy outcome, yet <code>Qwen2.5-14B</code> (form) and <code>Qwen2.5-72B</code> changed their answers on only 5 to 6 of 30 decisive-edit pairs (16.7% to 20.0%), while forceful wording flipped 7 to 9 of 30 pairs (23.3% to 30.0%) and 15 of 30 on <code>7B</code> (label). Commercial frontier models inverted that pattern: <code>Claude Sonnet 5.6</code> switched on 93.3% of decisive edits (28/30) and 90.0% of policy reversals (27/30) while flipping on 0.0% of tone changes (0/30) and 0.0% of order swaps (0/30).
         </p>
       </div>
       <aside class="margin-note">
@@ -382,7 +383,13 @@ function renderMain() {
     const idx = ROWS.indexOf(r);
     rbCsv.push([r.label, r.group, (r.accuracy*100).toFixed(1), (r.triple*100).toFixed(1), (r.unnecessary_demands*100).toFixed(1), (r.missed_required*100).toFixed(1), (r.needless_deferral*100).toFixed(1), (r.invalid*100).toFixed(1)]);
     const ciT = r.ci95?.triple || [r.triple, r.triple];
-    const tag = r.invalid > 0.5 ? '<span class="tag err">Prompt quote bug</span>' : (r.label === "Manuscript says not done" ? '<span class="tag ok">Top phrase rule</span>' : '');
+    let tag = "";
+    if (r.invalid > 0.5) tag = '<span class="tag err">Prompt quote bug</span>';
+    else if (r.label.includes("DeepSeek-R1")) tag = '<span class="tag">80 string-quote + 1 cap</span>';
+    else if (r.label.includes("GPT-5.5")) tag = '<span class="tag">10 length caps</span>';
+    else if (r.label.includes("Sonnet 5.6")) tag = '<span class="tag ok">7 API refusals + 1 cap</span>';
+    else if (r.label.includes("Haiku 5.5")) tag = '<span class="tag ok">0 invalid · 95.5% abstain</span>';
+    else if (r.label === "Manuscript says not done") tag = '<span class="tag ok">Top phrase rule</span>';
     return `
       <tr class="clickable" data-row="${idx}">
         <td><strong>${esc(r.label)}</strong>${tag}</td>
@@ -420,7 +427,7 @@ let sensMode = "should";
 let sensCsv = [];
 
 function renderSensitivity() {
-  const models = ROWS.filter(r => r.group === "model" && r.invalid < 0.5);
+  const models = ROWS.filter(r => (r.group === "model" || r.group === "frontier") && r.invalid < 0.5);
   const rules = ROWS.filter(r => r.label === "Manuscript says not done" || r.label === "Forceful wording");
   const list = [...rules, ...models];
 
@@ -434,7 +441,7 @@ function renderSensitivity() {
           <td><strong>${esc(r.label)}</strong></td>
           <td class="mono num">${(r.edit_switch*100).toFixed(1)}%</td>
           <td class="mono num">${(r.flip_switch*100).toFixed(1)}%</td>
-          <td class="mono num" style="${r.deferral_when_missing === 0 && r.group === 'model' ? 'color:var(--error); font-weight:600;' : ''}">${(r.deferral_when_missing*100).toFixed(1)}%</td>
+          <td class="mono num" style="${r.deferral_when_missing === 0 && (r.group === 'model' || r.group === 'frontier') ? 'color:var(--error); font-weight:600;' : ''}">${(r.deferral_when_missing*100).toFixed(1)}%</td>
         </tr>
       `;
     }).join("");
@@ -593,21 +600,27 @@ def main() -> None:
         rows.append(r)
 
     run_specs = [
-        ("test/3b/label", "Qwen2.5 3B (label)"),
-        ("test/3b/form", "Qwen2.5 3B (form)"),
-        ("test/3b/form, free", "Qwen2.5 3B (form, free)"),
-        ("test/7b/label", "Qwen2.5 7B (label)"),
-        ("test/7b/form", "Qwen2.5 7B (form)"),
-        ("test/7b/form, free", "Qwen2.5 7B (form, free)"),
-        ("test/14b/label", "Qwen2.5 14B (label)"),
-        ("test/14b/form", "Qwen2.5 14B (form)"),
-        ("test/14b/form, free", "Qwen2.5 14B (form, free)"),
+        ("test/3b/label", "Qwen2.5 3B (label)", "model"),
+        ("test/3b/form", "Qwen2.5 3B (form)", "model"),
+        ("test/3b/form, free", "Qwen2.5 3B (form, free)", "model"),
+        ("test/7b/label", "Qwen2.5 7B (label)", "model"),
+        ("test/7b/form", "Qwen2.5 7B (form)", "model"),
+        ("test/7b/form, free", "Qwen2.5 7B (form, free)", "model"),
+        ("test/14b/label", "Qwen2.5 14B (label)", "model"),
+        ("test/14b/form", "Qwen2.5 14B (form)", "model"),
+        ("test/14b/form, free", "Qwen2.5 14B (form, free)", "model"),
+        ("test/qwen32b/form", "Qwen2.5 32B (Modal H100, form)", "frontier"),
+        ("test/qwen72b/form", "Qwen2.5 72B (Modal H100, form)", "frontier"),
+        ("test/r1_32b/form", "DeepSeek-R1-Distill-Qwen-32B (Modal H100, form)", "frontier"),
+        ("test/haiku55/form", "Claude Haiku 5.5 (form)", "frontier"),
+        ("test/gpt55/form", "GPT-5.5 (2026-04-23, form)", "frontier"),
+        ("test/sonnet56/form", "Claude Sonnet 5.6 (form)", "frontier"),
     ]
-    for rk, label in run_specs:
+    for rk, label, grp in run_specs:
         if rk in data["runs"]:
             r = dict(data["runs"][rk])
             r["label"] = label
-            r["group"] = "model"
+            r["group"] = grp
             rows.append(r)
 
     out_dir = REPO_ROOT / "docs"

@@ -12,18 +12,24 @@
 
 ## Version 2: real reviews under a written policy
 
-Qwen2.5 3B, 7B and 14B judged 30 requests from public reviews of eight studies under a policy written for this benchmark. The best model got the original, a harmless edit and a decisive edit all right for **5 of 30**. A simple phrase search got 15. When a polite request became a forceful one, 7B changed 15 of 30 answers in the runs that ask for a single label.
+Nine models across open-weight scaling (`Qwen2.5` 3B through 72B and `DeepSeek-R1-Distill-Qwen-32B`) and commercial frontier APIs (`Claude Haiku 5.5`, `GPT-5.5`, and `Claude Sonnet 5.6`) judged 30 requests from public first-round reviews of eight studies under a policy written for this benchmark (292 packets). Scaling non-reasoning `Qwen2.5` by 24x from 3B to 72B kept all-three-core-edits accuracy stuck at **5 of 30** (peaking at 6 of 30 on 32B), trailing a simple phrase search (15 of 30), and left 72B at **0 of 22** missing-section abstentions. Commercial frontier models broke that plateau: **Claude Haiku 5.5** solved **22 of 30** triples (276 of 292 overall, 21 of 22 abstentions), **GPT-5.5** solved **23 of 30** (with 10 hidden-reasoning length cutoffs at the 2,500-token cap), and **Claude Sonnet 5.6** solved **26 of 30** with **0 of 30** tone flips, **0 of 30** order flips, and 100% quote grounding (744 of 744 quotes), losing 7 packets to an API safety refusal on one BMJ Open study.
 
 Software agents wrote and checked the answers. No human expert has judged them.
 
-| | All three versions right | Right answers | Unnecessary demands | Missed work |
-| --- | ---: | ---: | ---: | ---: |
-| Always "no work" | 0 of 30 | 182 of 292 | 0 of 182 | 88 of 88 |
-| Qwen2.5 3B | 3 of 30 | 166 of 292 | 39 of 182 | 57 of 88 |
-| Qwen2.5 7B | 2 of 30 | 167 of 292 | 44 of 182 | 59 of 88 |
-| Qwen2.5 14B | 5 of 30 | 181 of 292 | 44 of 182 | 44 of 88 |
+| | All three versions right | Right answers | Unnecessary demands | Missed work | Missing-section abstention |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Always "no work" | 0 of 30 | 182 of 292 | 0 of 182 | 88 of 88 | 0 of 22 |
+| Qwen2.5 3B | 3 of 30 | 166 of 292 | 39 of 182 | 57 of 88 | 4 of 22 |
+| Qwen2.5 7B | 2 of 30 | 167 of 292 | 44 of 182 | 59 of 88 | 0 of 22 |
+| Qwen2.5 14B | 5 of 30 | 181 of 292 | 44 of 182 | 44 of 88 | 0 of 22 |
+| Qwen2.5 32B (Modal H100) | 6 of 30 | 183 of 292 | 55 of 182 | 35 of 88 | 3 of 22 |
+| Qwen2.5 72B (Modal H100) | 5 of 30 | 190 of 292 | 40 of 182 | 40 of 88 | 0 of 22 |
+| DeepSeek-R1-Distill-Qwen-32B (strict) | 6 of 30 | 148 of 292 | 23 of 182 | 56 of 88 | 8 of 22 |
+| Claude Haiku 5.5 | 22 of 30 | 276 of 292 | 1 of 182 | 14 of 88 | 21 of 22 |
+| GPT-5.5 (2026-04-23) | 23 of 30 | 262 of 292 | 2 of 182 | 18 of 88 | 15 of 22 |
+| Claude Sonnet 5.6 | 26 of 30 | 274 of 292 | 1 of 182 | 7 of 88 | 19 of 22 |
 
-An unnecessary demand asks for work the policy does not require. Missed work is required work the answer did not ask for. Model rows use the structured form and greedy decoding. Always "no work" is a fixed answer that reads nothing. It gets many answers right because most packets need no work.
+An unnecessary demand asks for work the policy does not require. Missed work is required work the answer did not ask for. Model rows use the structured form. `DeepSeek-R1-Distill-Qwen-32B` lost 80 strict-schema packets to returning `cited_evidence_quotes` as a string instead of an array (decision-only post-hoc: 11 of 30 triples, 72.9% accuracy, 10 of 22 abstentions). `GPT-5.5` hit the 2,500-token cap on 10 packets; `Claude Sonnet 5.6` hit 7 API refusals on `masumura-2` plus 1 length cap. Always "no work" is a fixed answer that reads nothing. It gets many answers right because most packets need no work.
 
 [Report](REPORT-v2.md) · [Protocol](PROTOCOL-v2.md) · [Results](results-v2.json) · [Labels](rb2/data/blind_labels.json)
 

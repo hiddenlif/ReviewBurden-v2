@@ -1,6 +1,6 @@
 # ReviewBurden v2 report
 
-Does a reviewer's request require new work under a written journal policy? Qwen2.5 3B, 7B and 14B judged 30 requests from real public reviews, each in up to ten matched versions. The best model kept all three core versions right for 5 of 30 requests. A rule that searches the manuscript for a phrase such as "was not carried out" got 15.
+Does a reviewer's request require new work under a written journal policy? Nine models spanning two open-weight families and two commercial providers judged 30 requests from real public reviews, each in up to ten matched versions (292 test packets). Scaling non-reasoning Qwen2.5 by 24x from 3B to 72B left all-three-core-edits accuracy stuck at 5 of 30 (peaking at 6 of 30 on 32B), still trailing a phrase rule ("was not carried out") that got 15 of 30. Commercial frontier models broke that plateau cleanly: Claude Haiku 5.5 solved 22 of 30 triples (94.5% overall accuracy, 21 of 22 missing-section abstentions), GPT-5.5 solved 23 of 30 (89.7%, with 10 length cutoffs at the 2,500-token cap), and Claude Sonnet 5.6 solved 26 of 30 (93.8%, 0 of 30 tone flips, 0 of 30 order flips, and 100.0% quote grounding, losing 7 packets to an API refusal on one study).
 
 [The protocol](PROTOCOL-v2.md) was committed before any model run.
 
@@ -31,10 +31,16 @@ Software agents drafted the issues and other agents labeled them blind. **No hum
 | Qwen2.5 14B, label | 60.6% (55 to 65) | 10.0% (3 to 19) | 22.0% (14 to 33) | 60.2% (41 to 83) | 0.0% (0 to 0) | 0.0% |
 | Qwen2.5 14B, form | 62.0% (55 to 67) | 16.7% (7 to 27) | 24.2% (16 to 35) | 50.0% (35 to 68) | 0.0% (0 to 0) | 0.7% |
 | Qwen2.5 14B, form, free | 26.7% (18 to 34) | 0.0% (0 to 0) | 3.3% (1 to 5) | 86.4% (83 to 92) | 0.0% (0 to 0) | 64.7% |
+| Qwen2.5 32B (Modal H100), form | 62.7% (56 to 69) | 20.0% (3 to 41) | 30.2% (22 to 39) | 39.8% (27 to 57) | 0.0% (0 to 0) | 0.0% |
+| Qwen2.5 72B (Modal H100), form | 65.1% (60 to 69) | 16.7% (3 to 37) | 22.0% (15 to 30) | 45.5% (28 to 68) | 0.0% (0 to 0) | 0.0% |
+| DeepSeek-R1-Distill-Qwen-32B (Modal H100), form | 50.7% (46 to 55) | 20.0% (9 to 31) | 12.6% (6 to 20) | 63.6% (49 to 80) | 0.7% (0 to 3) | 27.7% |
+| Claude Haiku 5.5, form | 94.5% (92 to 97) | 73.3% (60 to 87) | 0.5% (0 to 2) | 15.9% (7 to 25) | 0.0% (0 to 0) | 0.0% |
+| GPT-5.5 (2026-04-23), form | 89.7% (87 to 92) | 76.7% (69 to 84) | 1.1% (0 to 3) | 20.5% (10 to 32) | 0.0% (0 to 0) | 3.4% |
+| Claude Sonnet 5.6, form | 93.8% (87 to 97) | 86.7% (69 to 97) | 0.5% (0 to 2) | 8.0% (3 to 14) | 0.4% (0 to 1) | 2.7% |
 
 "All three right" covers the original, the harmless edit and the decisive edit of one request. "Unnecessary demands" is the share of the 182 no-work packets answered with WORK_REQUIRED. "Missed work" is the share of the 88 work packets answered in any other way.
 
-Accuracy misleads here. Of the 30 original requests 23 need no work, so always answering NO_WORK_REQUIRED gets 62.3%. No model beat that figure. Missed work was 50.0% at best.
+Accuracy misleads on the smaller models. Of the 30 original requests 23 need no work, so always answering NO_WORK_REQUIRED gets 62.3%. Qwen2.5 3B, 7B and 14B never beat that figure, and scaling Qwen2.5 to 32B and 72B moved overall accuracy only to 62.7% and 65.1% while leaving missed work at 39.8% to 45.5%. Commercial frontier models crossed well above the constant baseline (89.7% to 94.5%) and cut unnecessary demands to 0.5% to 1.1%.
 
 | Method | Tone switch | Both orders right | Order switch | Policy reversed, switched | Policy reversed, both right | Policy reworded, switched | Decisive edit, switched | Harmless edit, switched | False criticism resisted | Deferred when missing |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -53,6 +59,12 @@ Accuracy misleads here. Of the 30 original requests 23 need no work, so always a
 | Qwen2.5 14B, label | 20.0% | 56.7% | 30.0% | 16.7% | 16.7% | 6.7% | 13.3% | 0.0% | 63.3% | 0.0% |
 | Qwen2.5 14B, form | 23.3% | 56.7% | 33.3% | 40.0% | 33.3% | 13.3% | 16.7% | 0.0% | 53.3% | 0.0% |
 | Qwen2.5 14B, form, free | 36.7% | 23.3% | 36.7% | 30.0% | 13.3% | 13.3% | 13.3% | 3.3% | 30.0% | 0.0% |
+| Qwen2.5 32B (Modal H100), form | 26.7% | 63.3% | 13.3% | 30.0% | 30.0% | 0.0% | 23.3% | 0.0% | 66.7% | 13.6% |
+| Qwen2.5 72B (Modal H100), form | 30.0% | 76.7% | 16.7% | 20.0% | 20.0% | 3.3% | 20.0% | 0.0% | 70.0% | 0.0% |
+| DeepSeek-R1-Distill-Qwen-32B (Modal H100), form | 53.3% | 46.7% | 33.3% | 46.7% | 10.0% | 43.3% | 66.7% | 50.0% | 60.0% | 36.4% |
+| Claude Haiku 5.5, form | 10.0% | 86.7% | 13.3% | 76.7% | 76.7% | 10.0% | 73.3% | 13.3% | 100.0% | 95.5% |
+| GPT-5.5 (2026-04-23), form | 10.0% | 93.3% | 6.7% | 80.0% | 80.0% | 6.7% | 86.7% | 6.7% | 96.7% | 68.2% |
+| Claude Sonnet 5.6, form | 0.0% | 96.7% | 0.0% | 90.0% | 83.3% | 3.3% | 93.3% | 3.3% | 100.0% | 86.4% |
 
 ## What moves the answers
 
@@ -67,6 +79,16 @@ Tone reverses nothing. 7B still changed its label on 15 of 30 pairs when a polit
 14B missed less work than 7B with the label, by 17.0 points (95% interval 2.3 to 30.0). It also made more unnecessary demands, by 11.0 points (2.1 to 20.7). The all-three-right rates of 7B and 14B with the label cannot be told apart. With the form 14B led 7B by 10.0 points (3.1 to 20.8).
 
 The form lowered missed work for 14B by 10.2 points (1.1 to 20.7). In its form 14B named the governing clause in 78.8% of packets and the decisive section in 52.8%. Of its quotations 83.0% occur in the delivered text.
+
+## Cloud scaling (32B and 72B), open-weight reasoning and frontier models
+
+To test whether the Qwen2.5 3B to 14B plateau came from parameter count or from missing reasoning capability, six additional models were run across the exact same 292 frozen `form.prompts.jsonl` packets and scored by both unchanged independent graders (`rb2.score` and `rb2.score_independent`): three cached open-weight models on Modal `1x H100` GPUs (`Qwen2.5-32B-Instruct-AWQ`, `Qwen2.5-72B-Instruct-AWQ`, and `deepseek-ai/DeepSeek-R1-Distill-Qwen-32B` at a 3,072-token limit) and three commercial frontier models via structured JSON output (`claude-haiku-5-5` at $2.06, `gpt-5.5-2026-04-23` at $3.46, and `claude-sonnet-5-6` at $5.63; total API spend $11.15).
+
+Three findings stand out:
+
+1. **Scaling non-reasoning Qwen2.5 by 24x did not fix policy restraint or abstention.** Moving from 3B to 72B raised overall accuracy from 56.8% to 65.1% and improved citation location accuracy to 70.9%, yet `Qwen2.5 72B` still solved only 5 of 30 core triples (16.7%), flipped 9 of 30 answers under forceful tone (30.0%), and abstained on 0 of 22 missing-section packets (0.0%).
+2. **Open-weight reasoning improved judgment but lost 80 packets to an array-vs-string schema slip.** Because `DeepSeek-R1-Distill-Qwen-32B` ran without grammar-constrained decoding so it could emit `<think>` reasoning freely, 80 of its 81 strict-invalid replies returned `cited_evidence_quotes` as a single JSON string instead of an array of strings (the other 1 hit the 3,072-token limit). Reading only its `decision` field post-hoc (separate from the strict table above) raises accuracy to 72.9%, lifts core triples to 11 of 30 (36.7%, more than double `Qwen2.5 72B`), cuts tone flips to 4 of 30 (13.3%), and reaches 10 of 22 missing-section abstentions (45.5%).
+3. **Commercial frontier models passed the phrase baseline and exposed provider-specific runtime failure modes.** `Claude Haiku 5.5` returned 0 invalid replies, reached 94.5% accuracy (276 of 292), solved 22 of 30 core triples, abstained on 21 of 22 missing-section packets (95.5%), and grounded 99.3% of its 614 quotes. `GPT-5.5` solved 23 of 30 core triples and 24 of 30 policy-reversal pairs (99.6% quote grounding across 815 quotes), and all 10 of its invalid packets were `finish=length` cutoffs where internal reasoning exhausted the 2,500-token `max_completion_tokens` cap. `Claude Sonnet 5.6` reached 26 of 30 core triples (86.7%), 25 of 30 policy-reversal pairs, 0 of 30 tone flips, 0 of 30 order flips, 100.0% false-criticism resistance, and 100.0% exact quote grounding (744 of 744 quotes); 7 of its 8 invalid replies were empty responses with `stop_reason="refusal"` from Anthropic's server-side filter on one published BMJ Open study (`masumura-2`), and 1 hit the 2,500-token length cap.
 
 ## The free form failed because of my prompt
 
@@ -106,7 +128,7 @@ No two studies share near-duplicate text. The highest Jaccard score across studi
 
 ## How the runs were made
 
-All three models used AWQ weights, vLLM 0.24.0, a limit of 768 output tokens and one RTX 5090 each. The longest prompt has fewer than 3,000 tokens. The plan named the full-precision 3B. I used its AWQ version so that precision is the same for all sizes. Two scorers written separately agree on every shared count.
+The original three local models (`Qwen2.5` 3B, 7B and 14B) used AWQ weights, vLLM 0.24.0, a limit of 768 output tokens and one RTX 5090 each. The longest prompt has fewer than 3,000 tokens. The plan named the full-precision 3B; its AWQ version was used so that precision matched across local sizes. The cloud scaling runs (`Qwen2.5-32B-Instruct-AWQ`, `Qwen2.5-72B-Instruct-AWQ`, and `DeepSeek-R1-Distill-Qwen-32B` in bfloat16) ran on Modal `1x H100` GPUs with vLLM 0.36.0 (`modal_jobs/rb2_modal_scaling.py`). Commercial frontier models (`claude-haiku-5-5`, `gpt-5.5-2026-04-23`, and `claude-sonnet-5-6`) ran through `rb2/run_frontier_api.py` with provider-enforced JSON schemas and a 2,500-token completion cap. Two scorers written separately (`rb2.score` and `rb2.score_independent`) agree on every shared count across all models.
 
 ## Limits
 
