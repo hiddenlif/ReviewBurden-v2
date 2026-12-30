@@ -119,3 +119,21 @@
 !/.github/workflows/
 /.github/workflows/*
 !/.github/workflows/reader.yml
+
+# ReviewBurden v2. Manuscript excerpts, review quotations, prompts and raw replies stay private. lock.json holds their digests.
+!/PROTOCOL-v2.md
+!/REPORT-v2.md
+!/results-v2.json
+!/rb2/
+/rb2/*
+!/rb2/*.py
+!/rb2/data/
+/rb2/data/*
+!/rb2/data/keys.jsonl
+!/rb2/data/form.schema.json
+!/rb2/data/lock.json
+!/rb2/data/similarity.json
+!/rb2/data/blind_labels.json
+!/tests/
+/tests/*
+!/tests/test_rb2.py

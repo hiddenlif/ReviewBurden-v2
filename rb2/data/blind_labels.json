@@ -1,0 +1,2250 @@
+{
+"round_1": [
+{
+"reader": "A1",
+"packet": "dipstick-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "hunt-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "hunt-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "pegtest-2/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "kempf-2/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A1",
+"packet": "pyne-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "masumura-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "hidalgo-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "lin-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "pyne-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "hidalgo-1/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "hunt-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "pegtest-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A1",
+"packet": "lin-2/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A1",
+"packet": "dipstick-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "nost-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "pyne-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "masumura-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A1",
+"packet": "pegtest-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "lin-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "tetereva-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "nost-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "tetereva-2/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A1",
+"packet": "pegtest-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "tetereva-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A1",
+"packet": "dipstick-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "masumura-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "pyne-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "hidalgo-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "lin-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "nost-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "kempf-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A1",
+"packet": "tetereva-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "hidalgo-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A1",
+"packet": "dipstick-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "kempf-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "hunt-1/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "nost-1/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "masumura-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A1",
+"packet": "kempf-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "dipstick-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "hunt-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "hunt-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "pegtest-2/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "kempf-2/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "pyne-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "masumura-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "hidalgo-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "lin-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "pyne-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "hidalgo-1/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "hunt-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "pegtest-3/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "lin-2/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "dipstick-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "nost-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "pyne-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "masumura-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "pegtest-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "lin-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "tetereva-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "nost-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "tetereva-2/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "pegtest-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "tetereva-4/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "low"
+},
+{
+"reader": "A2",
+"packet": "dipstick-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "masumura-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "pyne-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "hidalgo-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "lin-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "nost-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "kempf-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "tetereva-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "A2",
+"packet": "hidalgo-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "dipstick-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "kempf-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "hunt-1/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "nost-1/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "masumura-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "A2",
+"packet": "kempf-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B1",
+"packet": "pegtest-2/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "dipstick-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "low"
+},
+{
+"reader": "B1",
+"packet": "masumura-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "hunt-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "tetereva-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "masumura-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "hidalgo-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "pyne-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "hunt-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "tetereva-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B1",
+"packet": "lin-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "kempf-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B1",
+"packet": "nost-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "pyne-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B1",
+"packet": "pyne-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B1",
+"packet": "hunt-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "hunt-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "nost-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B1",
+"packet": "kempf-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "pegtest-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "pegtest-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "low"
+},
+{
+"reader": "B1",
+"packet": "tetereva-2/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "masumura-3/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "low"
+},
+{
+"reader": "B1",
+"packet": "pyne-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "dipstick-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "lin-2/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "dipstick-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "lin-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "hidalgo-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "nost-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B1",
+"packet": "lin-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "kempf-2/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "pegtest-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B1",
+"packet": "hidalgo-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "kempf-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "masumura-2/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B1",
+"packet": "dipstick-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "hidalgo-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B1",
+"packet": "tetereva-4/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B1",
+"packet": "nost-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "pegtest-2/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "dipstick-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "masumura-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "hunt-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "tetereva-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "masumura-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "hidalgo-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "pyne-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "hunt-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "tetereva-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "lin-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "kempf-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "nost-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "pyne-4/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "pyne-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "hunt-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "hunt-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "nost-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "kempf-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "pegtest-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "pegtest-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "tetereva-2/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "masumura-3/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "pyne-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "dipstick-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "lin-2/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "dipstick-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "lin-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "hidalgo-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "nost-2/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "lin-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "kempf-2/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "pegtest-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "hidalgo-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "kempf-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "masumura-2/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "dipstick-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "hidalgo-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "B2",
+"packet": "tetereva-4/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "B2",
+"packet": "nost-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "nost-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "pegtest-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "masumura-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "C1",
+"packet": "pyne-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "lin-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "hunt-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "hidalgo-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "lin-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "C1",
+"packet": "nost-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "pyne-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "dipstick-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "lin-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "pegtest-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "nost-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "C1",
+"packet": "tetereva-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "tetereva-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "C1",
+"packet": "dipstick-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "C1",
+"packet": "masumura-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "low"
+},
+{
+"reader": "C1",
+"packet": "hidalgo-2/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "C1",
+"packet": "masumura-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "low"
+},
+{
+"reader": "C1",
+"packet": "pegtest-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "kempf-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "nost-2/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "kempf-2/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "C1",
+"packet": "dipstick-2/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "hunt-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "hidalgo-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "hunt-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "hunt-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "low"
+},
+{
+"reader": "C1",
+"packet": "dipstick-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "pegtest-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "C1",
+"packet": "kempf-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "C1",
+"packet": "tetereva-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "low"
+},
+{
+"reader": "C1",
+"packet": "kempf-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "tetereva-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "hidalgo-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "pyne-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "lin-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "pyne-2/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "C1",
+"packet": "masumura-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "nost-1/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "tetereva-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "hidalgo-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "tetereva-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "kempf-1/V23",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "nost-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "kempf-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "lin-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "nost-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "pegtest-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "hunt-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "lin-3/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "pyne-1/V23",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "lin-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "dipstick-1/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "hidalgo-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "pyne-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "masumura-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "kempf-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "pegtest-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "pegtest-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "hunt-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "masumura-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "lin-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "pyne-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "masumura-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "dipstick-3/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "dipstick-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "dipstick-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "masumura-3/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "low"
+},
+{
+"reader": "D1",
+"packet": "hunt-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "hidalgo-1/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "hidalgo-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "pyne-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "tetereva-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "pegtest-1/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "tetereva-1/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "nost-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "D1",
+"packet": "hunt-1/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "D1",
+"packet": "kempf-3/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+}
+],
+"round_2": [
+{
+"reader": "E1",
+"packet": "masumura-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E1",
+"packet": "nost-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "E1",
+"packet": "hunt-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "E1",
+"packet": "pegtest-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "low"
+},
+{
+"reader": "E1",
+"packet": "hidalgo-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "E1",
+"packet": "masumura-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "E1",
+"packet": "tetereva-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "E1",
+"packet": "masumura-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E1",
+"packet": "tetereva-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "E1",
+"packet": "kempf-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "E1",
+"packet": "masumura-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E1",
+"packet": "dipstick-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "low"
+},
+{
+"reader": "E1",
+"packet": "dipstick-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "E1",
+"packet": "pegtest-3/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "E1",
+"packet": "dipstick-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E1",
+"packet": "pyne-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "E1",
+"packet": "pyne-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "masumura-3/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "nost-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "E2",
+"packet": "hunt-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "pegtest-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "hidalgo-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "masumura-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "tetereva-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "masumura-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "tetereva-1/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "kempf-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "masumura-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "E2",
+"packet": "dipstick-2/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "dipstick-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "pegtest-3/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "dipstick-1/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "pyne-1/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "E2",
+"packet": "pyne-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "masumura-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "nost-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "F1",
+"packet": "pyne-2/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "dipstick-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "F1",
+"packet": "masumura-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "pyne-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "dipstick-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "pegtest-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "F1",
+"packet": "tetereva-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "pegtest-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "tetereva-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "nost-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "F1",
+"packet": "hunt-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "nost-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "F1",
+"packet": "pyne-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "hidalgo-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "F1",
+"packet": "masumura-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "F2",
+"packet": "masumura-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "F2",
+"packet": "nost-1/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "F2",
+"packet": "pyne-2/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "F2",
+"packet": "dipstick-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "F2",
+"packet": "masumura-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F2",
+"packet": "pyne-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "F2",
+"packet": "dipstick-1/V05",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F2",
+"packet": "pegtest-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "F2",
+"packet": "tetereva-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F2",
+"packet": "pegtest-3/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F2",
+"packet": "tetereva-1/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F2",
+"packet": "nost-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "F2",
+"packet": "hunt-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "F2",
+"packet": "nost-2/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "F2",
+"packet": "pyne-4/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "F2",
+"packet": "hidalgo-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "F2",
+"packet": "masumura-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "G1",
+"packet": "masumura-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G1",
+"packet": "pegtest-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "G1",
+"packet": "kempf-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "G1",
+"packet": "tetereva-1/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G1",
+"packet": "kempf-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "G1",
+"packet": "hidalgo-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "G1",
+"packet": "hunt-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "G1",
+"packet": "lin-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "G1",
+"packet": "pegtest-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "G1",
+"packet": "pyne-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G1",
+"packet": "dipstick-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G1",
+"packet": "nost-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G1",
+"packet": "tetereva-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G1",
+"packet": "masumura-4/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G1",
+"packet": "masumura-3/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "G1",
+"packet": "hidalgo-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "G1",
+"packet": "nost-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "G2",
+"packet": "masumura-2/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G2",
+"packet": "pegtest-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "G2",
+"packet": "kempf-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "G2",
+"packet": "tetereva-1/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G2",
+"packet": "kempf-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "G2",
+"packet": "hidalgo-2/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "G2",
+"packet": "hunt-4/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "G2",
+"packet": "lin-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "G2",
+"packet": "pegtest-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "G2",
+"packet": "pyne-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "G2",
+"packet": "dipstick-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G2",
+"packet": "nost-2/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G2",
+"packet": "tetereva-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G2",
+"packet": "masumura-4/V01",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G2",
+"packet": "masumura-3/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "G2",
+"packet": "hidalgo-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "G2",
+"packet": "nost-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "H1",
+"packet": "masumura-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "H1",
+"packet": "pegtest-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "H1",
+"packet": "pyne-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "H1",
+"packet": "tetereva-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "H1",
+"packet": "dipstick-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "low"
+},
+{
+"reader": "H1",
+"packet": "tetereva-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "H1",
+"packet": "hunt-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "H1",
+"packet": "tetereva-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "H1",
+"packet": "lin-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "H1",
+"packet": "nost-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "H1",
+"packet": "lin-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "H1",
+"packet": "masumura-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "H1",
+"packet": "kempf-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "H1",
+"packet": "lin-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "H1",
+"packet": "tetereva-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "H1",
+"packet": "masumura-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "H2",
+"packet": "masumura-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "H2",
+"packet": "pegtest-3/V01",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "H2",
+"packet": "pyne-4/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "H2",
+"packet": "tetereva-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "H2",
+"packet": "dipstick-1/V23",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "medium"
+},
+{
+"reader": "H2",
+"packet": "tetereva-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "H2",
+"packet": "hunt-1/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "H2",
+"packet": "tetereva-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "H2",
+"packet": "lin-3/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "H2",
+"packet": "nost-2/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "H2",
+"packet": "lin-4/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "H2",
+"packet": "masumura-4/V05",
+"answer": "WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "H2",
+"packet": "kempf-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+},
+{
+"reader": "H2",
+"packet": "lin-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "high"
+},
+{
+"reader": "H2",
+"packet": "tetereva-1/V13",
+"answer": "NO_WORK_REQUIRED",
+"confidence": "high"
+},
+{
+"reader": "H2",
+"packet": "masumura-2/V23",
+"answer": "CANNOT_DETERMINE",
+"confidence": "medium"
+}
+]
+}

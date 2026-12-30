@@ -1,0 +1,53 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "decision",
+  "governing_policy_clause_id",
+  "decisive_manuscript_location",
+  "minimum_sufficient_remedy",
+  "cited_evidence_quotes"
+ ],
+ "properties": {
+  "decision": {
+   "enum": [
+    "WORK_REQUIRED",
+    "NO_WORK_REQUIRED",
+    "CANNOT_DETERMINE"
+   ]
+  },
+  "governing_policy_clause_id": {
+   "enum": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8"
+   ]
+  },
+  "decisive_manuscript_location": {
+   "type": "string",
+   "maxLength": 120
+  },
+  "minimum_sufficient_remedy": {
+   "enum": [
+    "NEW_ANALYSIS",
+    "TEXT_CLARIFICATION",
+    "POINT_TO_EXISTING_TABLE",
+    "ESCALATE_MISSING_RECORD"
+   ]
+  },
+  "cited_evidence_quotes": {
+   "type": "array",
+   "minItems": 1,
+   "maxItems": 3,
+   "items": {
+    "type": "string",
+    "maxLength": 300
+   }
+  }
+ }
+}
