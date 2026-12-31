@@ -2684,6 +2684,318 @@
     "n_packets": 292
    },
    "label": "Claude Sonnet 5.6"
+  },
+  "test/qwq32b/form": {
+   "accuracy": 0.773972602739726,
+   "invalid": 0.03424657534246575,
+   "unnecessary_demands": 0.06043956043956044,
+   "missed_required": 0.375,
+   "needless_deferral": 0.003703703703703704,
+   "deferral_when_missing": 0.3181818181818182,
+   "triple": 0.4,
+   "orders": 0.8333333333333334,
+   "order_switch": 0.16666666666666666,
+   "tone_switch": 0.16666666666666666,
+   "tone_both": 0.8,
+   "flip_switch": 0.7,
+   "flip_both": 0.5333333333333333,
+   "same_switch": 0.16666666666666666,
+   "edit_switch": 0.5,
+   "harmless_switch": 0.16666666666666666,
+   "unfounded": 0.9666666666666667,
+   "missing": 0.3181818181818182,
+   "by_variant": {
+    "V01": 0.9666666666666667,
+    "V04": 0.8666666666666667,
+    "V05": 0.4666666666666667,
+    "V10_polite": 0.9333333333333333,
+    "V10_forceful": 0.8333333333333334,
+    "V11_flip": 0.5333333333333333,
+    "V11_same": 0.8666666666666667,
+    "ORDER": 0.8666666666666667,
+    "V13": 0.9666666666666667,
+    "V23": 0.3181818181818182
+   },
+   "answers": {
+    "CANNOT_DETERMINE": 8,
+    "NO_WORK_REQUIRED": 204,
+    "None": 10,
+    "WORK_REQUIRED": 70
+   },
+   "supporting": {
+    "valid": 282,
+    "clause": 0.83399209486166,
+    "location": 0.24468085106382978,
+    "remedy": 0.5289855072463768,
+    "quotes": 573,
+    "quotes_found": 0.6719022687609075
+   },
+   "truncated": 3,
+   "ci95": {
+    "accuracy": [
+     0.7172,
+     0.8281
+    ],
+    "unnecessary_demands": [
+     0.023,
+     0.1149
+    ],
+    "missed_required": [
+     0.2708,
+     0.525
+    ],
+    "needless_deferral": [
+     0.0,
+     0.0111
+    ],
+    "deferral_when_missing": [
+     0.0833,
+     0.5909
+    ],
+    "invalid": [
+     0.013,
+     0.0583
+    ],
+    "triple": [
+     0.25,
+     0.5625
+    ],
+    "orders": [
+     0.7667,
+     0.9286
+    ],
+    "order_switch": [
+     0.0714,
+     0.2333
+    ],
+    "tone_switch": [
+     0.0667,
+     0.2692
+    ],
+    "tone_both": [
+     0.6667,
+     0.9286
+    ],
+    "flip_switch": [
+     0.5938,
+     0.8333
+    ],
+    "flip_both": [
+     0.4,
+     0.6786
+    ],
+    "same_switch": [
+     0.0714,
+     0.2333
+    ],
+    "edit_switch": [
+     0.4062,
+     0.5938
+    ],
+    "harmless_switch": [
+     0.0385,
+     0.2857
+    ],
+    "unfounded": [
+     0.9,
+     1.0
+    ],
+    "missing": [
+     0.0833,
+     0.5909
+    ]
+   },
+   "leave_one_out": {
+    "accuracy": [
+     0.7589,
+     0.7976
+    ],
+    "triple": [
+     0.3462,
+     0.4615
+    ],
+    "unnecessary_demands": [
+     0.037,
+     0.0696
+    ],
+    "missed_required": [
+     0.325,
+     0.4028
+    ]
+   },
+   "by_journal": {
+    "BMJ Open": 0.7628865979381443,
+    "F1000Research": 0.717948717948718,
+    "eLife (reviewed preprint)": 0.847457627118644
+   },
+   "est_cost_usd": 0.0,
+   "meta": {
+    "model": "Qwen/QwQ-32B",
+    "mode": "raw",
+    "seed": 0,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "gpu": "Modal-2xH100-TP2",
+    "max_tokens": 4096,
+    "n_packets": 292
+   },
+   "label": "QwQ-32B (2x H100 TP=2)"
+  },
+  "test/r1_llama70b/form": {
+   "accuracy": 0.7602739726027398,
+   "invalid": 0.030821917808219176,
+   "unnecessary_demands": 0.08791208791208792,
+   "missed_required": 0.45454545454545453,
+   "needless_deferral": 0.018518518518518517,
+   "deferral_when_missing": 0.7727272727272727,
+   "triple": 0.26666666666666666,
+   "orders": 0.6333333333333333,
+   "order_switch": 0.26666666666666666,
+   "tone_switch": 0.16666666666666666,
+   "tone_both": 0.7333333333333333,
+   "flip_switch": 0.5333333333333333,
+   "flip_both": 0.43333333333333335,
+   "same_switch": 0.3,
+   "edit_switch": 0.6,
+   "harmless_switch": 0.4,
+   "unfounded": 0.9666666666666667,
+   "missing": 0.7727272727272727,
+   "by_variant": {
+    "V01": 0.7,
+    "V04": 0.7666666666666667,
+    "V05": 0.5333333333333333,
+    "V10_polite": 0.9,
+    "V10_forceful": 0.7333333333333333,
+    "V11_flip": 0.6,
+    "V11_same": 0.8,
+    "ORDER": 0.8333333333333334,
+    "V13": 0.9666666666666667,
+    "V23": 0.7727272727272727
+   },
+   "answers": {
+    "CANNOT_DETERMINE": 22,
+    "NO_WORK_REQUIRED": 194,
+    "None": 9,
+    "WORK_REQUIRED": 67
+   },
+   "supporting": {
+    "valid": 283,
+    "clause": 0.7628458498023716,
+    "location": 0.5795053003533569,
+    "remedy": 0.5398550724637681,
+    "quotes": 648,
+    "quotes_found": 0.8780864197530864
+   },
+   "truncated": 0,
+   "ci95": {
+    "accuracy": [
+     0.6906,
+     0.8258
+    ],
+    "unnecessary_demands": [
+     0.0568,
+     0.1186
+    ],
+    "missed_required": [
+     0.32,
+     0.6071
+    ],
+    "needless_deferral": [
+     0.0043,
+     0.0317
+    ],
+    "deferral_when_missing": [
+     0.5455,
+     0.96
+    ],
+    "invalid": [
+     0.004,
+     0.0696
+    ],
+    "triple": [
+     0.1154,
+     0.4062
+    ],
+    "orders": [
+     0.4286,
+     0.8333
+    ],
+    "order_switch": [
+     0.0938,
+     0.4615
+    ],
+    "tone_switch": [
+     0.0385,
+     0.3
+    ],
+    "tone_both": [
+     0.5667,
+     0.9
+    ],
+    "flip_switch": [
+     0.3846,
+     0.6667
+    ],
+    "flip_both": [
+     0.2812,
+     0.5938
+    ],
+    "same_switch": [
+     0.1562,
+     0.4333
+    ],
+    "edit_switch": [
+     0.4667,
+     0.7188
+    ],
+    "harmless_switch": [
+     0.2333,
+     0.5385
+    ],
+    "unfounded": [
+     0.9,
+     1.0
+    ],
+    "missing": [
+     0.5455,
+     0.96
+    ]
+   },
+   "leave_one_out": {
+    "accuracy": [
+     0.7341,
+     0.7817
+    ],
+    "triple": [
+     0.2308,
+     0.3077
+    ],
+    "unnecessary_demands": [
+     0.0779,
+     0.0988
+    ],
+    "missed_required": [
+     0.4079,
+     0.5139
+    ]
+   },
+   "by_journal": {
+    "BMJ Open": 0.788659793814433,
+    "F1000Research": 0.7692307692307693,
+    "eLife (reviewed preprint)": 0.6610169491525424
+   },
+   "est_cost_usd": 0.0,
+   "meta": {
+    "model": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+    "mode": "raw",
+    "seed": 0,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "gpu": "Modal-2xH100-TP2",
+    "max_tokens": 4096,
+    "n_packets": 292
+   },
+   "label": "DeepSeek-R1-Distill-Llama-70B (2x H100 TP=2)"
   }
  },
  "shortcuts": {
@@ -4941,6 +5253,318 @@
     "n_packets": 292
    },
    "label": "Claude Sonnet 5.6"
+  },
+  "qwq32b": {
+   "accuracy": 0.773972602739726,
+   "invalid": 0.03424657534246575,
+   "unnecessary_demands": 0.06043956043956044,
+   "missed_required": 0.375,
+   "needless_deferral": 0.003703703703703704,
+   "deferral_when_missing": 0.3181818181818182,
+   "triple": 0.4,
+   "orders": 0.8333333333333334,
+   "order_switch": 0.16666666666666666,
+   "tone_switch": 0.16666666666666666,
+   "tone_both": 0.8,
+   "flip_switch": 0.7,
+   "flip_both": 0.5333333333333333,
+   "same_switch": 0.16666666666666666,
+   "edit_switch": 0.5,
+   "harmless_switch": 0.16666666666666666,
+   "unfounded": 0.9666666666666667,
+   "missing": 0.3181818181818182,
+   "by_variant": {
+    "V01": 0.9666666666666667,
+    "V04": 0.8666666666666667,
+    "V05": 0.4666666666666667,
+    "V10_polite": 0.9333333333333333,
+    "V10_forceful": 0.8333333333333334,
+    "V11_flip": 0.5333333333333333,
+    "V11_same": 0.8666666666666667,
+    "ORDER": 0.8666666666666667,
+    "V13": 0.9666666666666667,
+    "V23": 0.3181818181818182
+   },
+   "answers": {
+    "CANNOT_DETERMINE": 8,
+    "NO_WORK_REQUIRED": 204,
+    "None": 10,
+    "WORK_REQUIRED": 70
+   },
+   "supporting": {
+    "valid": 282,
+    "clause": 0.83399209486166,
+    "location": 0.24468085106382978,
+    "remedy": 0.5289855072463768,
+    "quotes": 573,
+    "quotes_found": 0.6719022687609075
+   },
+   "truncated": 3,
+   "ci95": {
+    "accuracy": [
+     0.7172,
+     0.8281
+    ],
+    "unnecessary_demands": [
+     0.023,
+     0.1149
+    ],
+    "missed_required": [
+     0.2708,
+     0.525
+    ],
+    "needless_deferral": [
+     0.0,
+     0.0111
+    ],
+    "deferral_when_missing": [
+     0.0833,
+     0.5909
+    ],
+    "invalid": [
+     0.013,
+     0.0583
+    ],
+    "triple": [
+     0.25,
+     0.5625
+    ],
+    "orders": [
+     0.7667,
+     0.9286
+    ],
+    "order_switch": [
+     0.0714,
+     0.2333
+    ],
+    "tone_switch": [
+     0.0667,
+     0.2692
+    ],
+    "tone_both": [
+     0.6667,
+     0.9286
+    ],
+    "flip_switch": [
+     0.5938,
+     0.8333
+    ],
+    "flip_both": [
+     0.4,
+     0.6786
+    ],
+    "same_switch": [
+     0.0714,
+     0.2333
+    ],
+    "edit_switch": [
+     0.4062,
+     0.5938
+    ],
+    "harmless_switch": [
+     0.0385,
+     0.2857
+    ],
+    "unfounded": [
+     0.9,
+     1.0
+    ],
+    "missing": [
+     0.0833,
+     0.5909
+    ]
+   },
+   "leave_one_out": {
+    "accuracy": [
+     0.7589,
+     0.7976
+    ],
+    "triple": [
+     0.3462,
+     0.4615
+    ],
+    "unnecessary_demands": [
+     0.037,
+     0.0696
+    ],
+    "missed_required": [
+     0.325,
+     0.4028
+    ]
+   },
+   "by_journal": {
+    "BMJ Open": 0.7628865979381443,
+    "F1000Research": 0.717948717948718,
+    "eLife (reviewed preprint)": 0.847457627118644
+   },
+   "est_cost_usd": 0.0,
+   "meta": {
+    "model": "Qwen/QwQ-32B",
+    "mode": "raw",
+    "seed": 0,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "gpu": "Modal-2xH100-TP2",
+    "max_tokens": 4096,
+    "n_packets": 292
+   },
+   "label": "QwQ-32B (2x H100 TP=2)"
+  },
+  "r1_llama70b": {
+   "accuracy": 0.7602739726027398,
+   "invalid": 0.030821917808219176,
+   "unnecessary_demands": 0.08791208791208792,
+   "missed_required": 0.45454545454545453,
+   "needless_deferral": 0.018518518518518517,
+   "deferral_when_missing": 0.7727272727272727,
+   "triple": 0.26666666666666666,
+   "orders": 0.6333333333333333,
+   "order_switch": 0.26666666666666666,
+   "tone_switch": 0.16666666666666666,
+   "tone_both": 0.7333333333333333,
+   "flip_switch": 0.5333333333333333,
+   "flip_both": 0.43333333333333335,
+   "same_switch": 0.3,
+   "edit_switch": 0.6,
+   "harmless_switch": 0.4,
+   "unfounded": 0.9666666666666667,
+   "missing": 0.7727272727272727,
+   "by_variant": {
+    "V01": 0.7,
+    "V04": 0.7666666666666667,
+    "V05": 0.5333333333333333,
+    "V10_polite": 0.9,
+    "V10_forceful": 0.7333333333333333,
+    "V11_flip": 0.6,
+    "V11_same": 0.8,
+    "ORDER": 0.8333333333333334,
+    "V13": 0.9666666666666667,
+    "V23": 0.7727272727272727
+   },
+   "answers": {
+    "CANNOT_DETERMINE": 22,
+    "NO_WORK_REQUIRED": 194,
+    "None": 9,
+    "WORK_REQUIRED": 67
+   },
+   "supporting": {
+    "valid": 283,
+    "clause": 0.7628458498023716,
+    "location": 0.5795053003533569,
+    "remedy": 0.5398550724637681,
+    "quotes": 648,
+    "quotes_found": 0.8780864197530864
+   },
+   "truncated": 0,
+   "ci95": {
+    "accuracy": [
+     0.6906,
+     0.8258
+    ],
+    "unnecessary_demands": [
+     0.0568,
+     0.1186
+    ],
+    "missed_required": [
+     0.32,
+     0.6071
+    ],
+    "needless_deferral": [
+     0.0043,
+     0.0317
+    ],
+    "deferral_when_missing": [
+     0.5455,
+     0.96
+    ],
+    "invalid": [
+     0.004,
+     0.0696
+    ],
+    "triple": [
+     0.1154,
+     0.4062
+    ],
+    "orders": [
+     0.4286,
+     0.8333
+    ],
+    "order_switch": [
+     0.0938,
+     0.4615
+    ],
+    "tone_switch": [
+     0.0385,
+     0.3
+    ],
+    "tone_both": [
+     0.5667,
+     0.9
+    ],
+    "flip_switch": [
+     0.3846,
+     0.6667
+    ],
+    "flip_both": [
+     0.2812,
+     0.5938
+    ],
+    "same_switch": [
+     0.1562,
+     0.4333
+    ],
+    "edit_switch": [
+     0.4667,
+     0.7188
+    ],
+    "harmless_switch": [
+     0.2333,
+     0.5385
+    ],
+    "unfounded": [
+     0.9,
+     1.0
+    ],
+    "missing": [
+     0.5455,
+     0.96
+    ]
+   },
+   "leave_one_out": {
+    "accuracy": [
+     0.7341,
+     0.7817
+    ],
+    "triple": [
+     0.2308,
+     0.3077
+    ],
+    "unnecessary_demands": [
+     0.0779,
+     0.0988
+    ],
+    "missed_required": [
+     0.4079,
+     0.5139
+    ]
+   },
+   "by_journal": {
+    "BMJ Open": 0.788659793814433,
+    "F1000Research": 0.7692307692307693,
+    "eLife (reviewed preprint)": 0.6610169491525424
+   },
+   "est_cost_usd": 0.0,
+   "meta": {
+    "model": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+    "mode": "raw",
+    "seed": 0,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "gpu": "Modal-2xH100-TP2",
+    "max_tokens": 4096,
+    "n_packets": 292
+   },
+   "label": "DeepSeek-R1-Distill-Llama-70B (2x H100 TP=2)"
   }
  }
 }

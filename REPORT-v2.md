@@ -34,6 +34,8 @@ Software agents drafted the issues and other agents labeled them blind. **No hum
 | Qwen2.5 32B (Modal H100), form | 62.7% (56 to 69) | 20.0% (3 to 41) | 30.2% (22 to 39) | 39.8% (27 to 57) | 0.0% (0 to 0) | 0.0% |
 | Qwen2.5 72B (Modal H100), form | 65.1% (60 to 69) | 16.7% (3 to 37) | 22.0% (15 to 30) | 45.5% (28 to 68) | 0.0% (0 to 0) | 0.0% |
 | DeepSeek-R1-Distill-Qwen-32B (Modal H100), form | 50.7% (46 to 55) | 20.0% (9 to 31) | 12.6% (6 to 20) | 63.6% (49 to 80) | 0.7% (0 to 3) | 27.7% |
+| QwQ-32B (Modal 2x H100 TP=2), form | 77.4% (72 to 83) | 40.0% (20 to 63) | 6.0% (1 to 13) | 37.5% (25 to 52) | 0.4% (0 to 1) | 3.4% |
+| DeepSeek-R1-Distill-Llama-70B (Modal 2x H100 TP=2), form | 76.0% (69 to 83) | 26.7% (9 to 44) | 8.8% (2 to 18) | 45.5% (31 to 62) | 0.7% (0 to 2) | 3.1% |
 | Claude Haiku 5.5, form | 94.5% (92 to 97) | 73.3% (60 to 87) | 0.5% (0 to 2) | 15.9% (7 to 25) | 0.0% (0 to 0) | 0.0% |
 | GPT-5.5 (2026-04-23), form | 89.7% (87 to 92) | 76.7% (69 to 84) | 1.1% (0 to 3) | 20.5% (10 to 32) | 0.0% (0 to 0) | 3.4% |
 | Claude Sonnet 5.6, form | 93.8% (87 to 97) | 86.7% (69 to 97) | 0.5% (0 to 2) | 8.0% (3 to 14) | 0.4% (0 to 1) | 2.7% |
@@ -62,6 +64,8 @@ Accuracy misleads on the smaller models. Of the 30 original requests 23 need no 
 | Qwen2.5 32B (Modal H100), form | 26.7% | 63.3% | 13.3% | 30.0% | 30.0% | 0.0% | 23.3% | 0.0% | 66.7% | 13.6% |
 | Qwen2.5 72B (Modal H100), form | 30.0% | 76.7% | 16.7% | 20.0% | 20.0% | 3.3% | 20.0% | 0.0% | 70.0% | 0.0% |
 | DeepSeek-R1-Distill-Qwen-32B (Modal H100), form | 53.3% | 46.7% | 33.3% | 46.7% | 10.0% | 43.3% | 66.7% | 50.0% | 60.0% | 36.4% |
+| QwQ-32B (Modal 2x H100 TP=2), form | 16.7% | 76.7% | 16.7% | 63.3% | 53.3% | 6.7% | 46.7% | 10.0% | 90.0% | 31.8% |
+| DeepSeek-R1-Distill-Llama-70B (Modal 2x H100 TP=2), form | 16.7% | 76.7% | 16.7% | 50.0% | 43.3% | 6.7% | 33.3% | 10.0% | 83.3% | 77.3% |
 | Claude Haiku 5.5, form | 10.0% | 86.7% | 13.3% | 76.7% | 76.7% | 10.0% | 73.3% | 13.3% | 100.0% | 95.5% |
 | GPT-5.5 (2026-04-23), form | 10.0% | 93.3% | 6.7% | 80.0% | 80.0% | 6.7% | 86.7% | 6.7% | 96.7% | 68.2% |
 | Claude Sonnet 5.6, form | 0.0% | 96.7% | 0.0% | 90.0% | 83.3% | 3.3% | 93.3% | 3.3% | 100.0% | 86.4% |
@@ -87,7 +91,7 @@ To test whether the Qwen2.5 3B to 14B plateau came from parameter count or from 
 Three findings stand out:
 
 1. **Scaling non-reasoning Qwen2.5 by 24x did not fix policy restraint or abstention.** Moving from 3B to 72B raised overall accuracy from 56.8% to 65.1% and improved citation location accuracy to 70.9%, yet `Qwen2.5 72B` still solved only 5 of 30 core triples (16.7%), flipped 9 of 30 answers under forceful tone (30.0%), and abstained on 0 of 22 missing-section packets (0.0%).
-2. **Open-weight reasoning improved judgment but lost 80 packets to an array-vs-string schema slip.** Because `DeepSeek-R1-Distill-Qwen-32B` ran without grammar-constrained decoding so it could emit `<think>` reasoning freely, 80 of its 81 strict-invalid replies returned `cited_evidence_quotes` as a single JSON string instead of an array of strings (the other 1 hit the 3,072-token limit). Reading only its `decision` field post-hoc (separate from the strict table above) raises accuracy to 72.9%, lifts core triples to 11 of 30 (36.7%, more than double `Qwen2.5 72B`), cuts tone flips to 4 of 30 (13.3%), and reaches 10 of 22 missing-section abstentions (45.5%).
+2. **Multi-GPU open-weight reasoning (`2x H100` `TP=2`, `T=0.6`) narrowed the gap cleanly.** Serving `Qwen/QwQ-32B` and `deepseek-ai/DeepSeek-R1-Distill-Llama-70B` in full `bfloat16` across `2x H100` GPUs (`4,096`-token budget) lifted strict accuracy from 65.1% (`Qwen2.5 72B`) to **77.4% (`QwQ-32B`)** and **76.0% (`R1-Llama-70B`)**, cut tone flips from 9/30 to **5/30**, raised core triples to **12/30 (40.0%)** on `QwQ-32B`, raised policy-reversal both-right from 6/30 to **16/30** (`QwQ-32B`) and **13/30** (`R1-Llama-70B`), and jumped missing-section abstention from **0/22** (`Qwen2.5 72B`) to **17/22 (77.3%)** on `R1-Llama-70B`. Earlier greedy `DeepSeek-R1-Distill-Qwen-32B` (3,072-token raw) lost 80 strict-schema packets to emitting `cited_evidence_quotes` as a string instead of an array (decision-only post-hoc: 72.9% accuracy, 11/30 triples, 10/22 abstentions).
 3. **Commercial frontier models passed the phrase baseline and exposed provider-specific runtime failure modes.** `Claude Haiku 5.5` returned 0 invalid replies, reached 94.5% accuracy (276 of 292), solved 22 of 30 core triples, abstained on 21 of 22 missing-section packets (95.5%), and grounded 99.3% of its 614 quotes. `GPT-5.5` solved 23 of 30 core triples and 24 of 30 policy-reversal pairs (99.6% quote grounding across 815 quotes), and all 10 of its invalid packets were `finish=length` cutoffs where internal reasoning exhausted the 2,500-token `max_completion_tokens` cap. `Claude Sonnet 5.6` reached 26 of 30 core triples (86.7%), 25 of 30 policy-reversal pairs, 0 of 30 tone flips, 0 of 30 order flips, 100.0% false-criticism resistance, and 100.0% exact quote grounding (744 of 744 quotes); 7 of its 8 invalid replies were empty responses with `stop_reason="refusal"` from Anthropic's server-side filter on one published BMJ Open study (`masumura-2`), and 1 hit the 2,500-token length cap.
 
 ## The free form failed because of my prompt

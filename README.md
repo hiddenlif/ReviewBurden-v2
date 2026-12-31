@@ -25,6 +25,8 @@ Software agents wrote and checked the answers. No human expert has judged them.
 | Qwen2.5 32B (Modal H100) | 6 of 30 | 183 of 292 | 55 of 182 | 35 of 88 | 3 of 22 |
 | Qwen2.5 72B (Modal H100) | 5 of 30 | 190 of 292 | 40 of 182 | 40 of 88 | 0 of 22 |
 | DeepSeek-R1-Distill-Qwen-32B (strict) | 6 of 30 | 148 of 292 | 23 of 182 | 56 of 88 | 8 of 22 |
+| QwQ-32B (2x H100 TP=2) | 12 of 30 | 226 of 292 | 11 of 182 | 33 of 88 | 7 of 22 |
+| DeepSeek-R1-Distill-Llama-70B (2x H100 TP=2) | 8 of 30 | 222 of 292 | 16 of 182 | 40 of 88 | 17 of 22 |
 | Claude Haiku 5.5 | 22 of 30 | 276 of 292 | 1 of 182 | 14 of 88 | 21 of 22 |
 | GPT-5.5 (2026-04-23) | 23 of 30 | 262 of 292 | 2 of 182 | 18 of 88 | 15 of 22 |
 | Claude Sonnet 5.6 | 26 of 30 | 274 of 292 | 1 of 182 | 7 of 88 | 19 of 22 |

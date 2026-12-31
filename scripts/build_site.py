@@ -166,7 +166,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     </div>
     <div class="meta-cell">
       <div class="meta-k">Models tested</div>
-      <div class="meta-v">9 models: Qwen2.5 3B to 72B, R1-32B, Haiku 5.5, GPT-5.5, Sonnet 5.6</div>
+      <div class="meta-v">11 models: Qwen2.5 3B to 72B, R1-32B/70B, QwQ-32B, Haiku 5.5, GPT-5.5, Sonnet 5.6</div>
     </div>
     <div class="meta-cell">
       <div class="meta-k">Duplicate check</div>
@@ -227,13 +227,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div class="figure-card">
       <div class="figure-head">
         <div>
-          <h3 class="figure-title">All 21 methods on 292 packets (95% bootstrap CIs over the 8 studies)</h3>
+          <h3 class="figure-title">All 23 methods on 292 packets (95% bootstrap CIs over the 8 studies)</h3>
           <div class="mono" style="color:var(--muted); margin-top:0.2rem;">Click any row to inspect all 10 variant scores, supporting grounding, and label counts</div>
         </div>
         <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
           <div class="seg-group" id="rb-filter">
-            <button class="seg-btn active" data-f="all">All 21 rows</button>
-            <button class="seg-btn" data-f="frontier">Frontier &amp; cloud (6)</button>
+            <button class="seg-btn active" data-f="all">All 23 rows</button>
+            <button class="seg-btn" data-f="frontier">Frontier &amp; cloud (8)</button>
             <button class="seg-btn" data-f="model">Local 3B-14B (9)</button>
             <button class="seg-btn" data-f="rule">Fixed rules (6)</button>
           </div>
@@ -621,6 +621,8 @@ def main() -> None:
         ("test/qwen32b/form", "Qwen2.5 32B (Modal H100, form)", "frontier"),
         ("test/qwen72b/form", "Qwen2.5 72B (Modal H100, form)", "frontier"),
         ("test/r1_32b/form", "DeepSeek-R1-Distill-Qwen-32B (Modal H100, form)", "frontier"),
+        ("test/qwq32b/form", "QwQ-32B (Modal 2x H100 TP=2, form)", "frontier"),
+        ("test/r1_llama70b/form", "DeepSeek-R1-Distill-Llama-70B (Modal 2x H100 TP=2, form)", "frontier"),
         ("test/haiku55/form", "Claude Haiku 5.5 (form)", "frontier"),
         ("test/gpt55/form", "GPT-5.5 (2026-04-23, form)", "frontier"),
         ("test/sonnet56/form", "Claude Sonnet 5.6 (form)", "frontier"),
