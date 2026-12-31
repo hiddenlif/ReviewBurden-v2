@@ -14,7 +14,7 @@
 
 Nine models across open-weight scaling (`Qwen2.5` 3B through 72B and `DeepSeek-R1-Distill-Qwen-32B`) and commercial frontier APIs (`Claude Haiku 5.5`, `GPT-5.5`, and `Claude Sonnet 5.6`) judged 30 requests from public first-round reviews of eight studies under a policy written for this benchmark (292 packets). Scaling non-reasoning `Qwen2.5` by 24x from 3B to 72B kept all-three-core-edits accuracy stuck at **5 of 30** (peaking at 6 of 30 on 32B), trailing a simple phrase search (15 of 30), and left 72B at **0 of 22** missing-section abstentions. Commercial frontier models broke that plateau: **Claude Haiku 5.5** solved **22 of 30** triples (276 of 292 overall, 21 of 22 abstentions), **GPT-5.5** solved **23 of 30** (with 10 hidden-reasoning length cutoffs at the 2,500-token cap), and **Claude Sonnet 5.6** solved **26 of 30** with **0 of 30** tone flips, **0 of 30** order flips, and 100% quote grounding (744 of 744 quotes), losing 7 packets to an API safety refusal on one BMJ Open study.
 
-Software agents wrote and checked the answers. No human expert has judged them.
+No human expert has judged the answers.
 
 | | All three versions right | Right answers | Unnecessary demands | Missed work | Missing-section abstention |
 | --- | ---: | ---: | ---: | ---: | ---: |
